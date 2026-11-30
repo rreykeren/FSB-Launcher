@@ -1,25 +1,25 @@
-# Launcher Fans Bola
+# FSB Launcher ⚽
 
 > **Launcher Android ringan bernuansa Hitam OLED yang memadukan kecepatan akses aplikasi dengan pusat informasi sepakbola dan cuaca langsung di layar beranda.**
 >
-> *Dibuat oleh **Riielt***
+> *Dibuat di Indonesia oleh **Riielt*** 
 
 ---
 
-## Sekilas Tentang Launcher Fans Bola
+## Sekilas Tentang FSB Launcher 🚀🚀🚀
 
-**Launcher Fans Bola** dirancang untuk penggemar sepakbola yang menginginkan layar utama (*home screen*) yang ringkas, responsif, dan hemat baterai. Mengusung latar default **Hitam OLED murni (`#000000`)**, aksen emas-zamrud khas stadion, serta tipografi **Iosevka Charon** yang tajam dan mudah dibaca, seluruh pengalaman navigasi terasa bersih tanpa elemen pengganggu seperti kolom pencarian berlebih atau petunjuk teks yang memenuhi layar.
+**FSB Launcher** dirancang untuk penggemar sepakbola yang menginginkan layar utama (*home screen*) yang ringkas, responsif, dan hemat baterai. Mengusung latar default **Hitam OLED murni (`#000000`)**, aksen emas-zamrud khas stadion, serta tipografi **Iosevka Charon** yang tajam dan mudah dibaca, seluruh pengalaman navigasi terasa bersih tanpa elemen pengganggu seperti kolom pencarian berlebih atau petunjuk teks yang memenuhi layar.
 
 ---
 
 ## Fitur Utama
 
-### 1. Beranda Minimalis & Dock 5 Slot Kustom
+### 1. Beranda Minimalis & Dock 5 Slot Kustom 🌟
 - **Tampilan Bersih & Fokus:** Hanya menampilkan jam digital, tanggal lokal, widget aktif, daftar aplikasi **Akses Cepat**, dan bilah dock bawah.
 - **5 Slot Dock Bawah Bebas Atur:** Isi seluruh 5 slot dock sesuai kebutuhan Anda—tanpa tombol laci aplikasi permanen di dock.
 - **Latar Hitam OLED Hemat Daya:** Default warna hitam pekat untuk efisiensi baterai optimal di layar AMOLED/OLED.
 
-### 2. Laci Aplikasi Berbasis Gestur
+### 2. Laci Aplikasi Berbasis Gestur 🌟
 - **Buka & Tutup Natural:** Geser layar ke atas (*swipe up*) di beranda atau area dock untuk membuka laci aplikasi, dan geser ke bawah (*swipe down*) atau tekan tombol **Back** untuk menutupnya.
 - **Grid Alfabetis A–Z Polos:** Menampilkan seluruh aplikasi terpasang dalam urutan abjad yang rapi dengan pilihan tata letak **4 atau 5 kolom**.
 - **Menu Tekan Tahan (*Long-Press*):** Tahan ikon aplikasi mana saja di laci untuk langsung memilih:
@@ -27,28 +27,34 @@
   - **Atur ke Dock Bawah** (Slot 1–5).
   - **Info Aplikasi** sistem Android.
 
-### 3. Widget Sepakbola Ringkas & Fans Bola Hub
+### 3. Widget Sepakbola Ringkas & Fans Bola Hub 🌟
 - **Fokus Skor & Highlight:** Widget di beranda tampil ringkas dengan skor langsung (*Live*), jadwal *kick-off*, siaran TV, serta cuplikan pencetak gol.
 - **Pin Liga & Filter Tim Favorit:** Sematkan liga pilihan (**Premier League, La Liga, Serie A, Bundesliga, Ligue 1, Champions League**) agar selalu berada di urutan teratas, lalu filter pertandingan antara **Semua** atau **Tim Favorit**.
 - **Fans Bola Hub:** Ketuk kartu widget sepakbola untuk membuka halaman lengkap berisi dua tab utama:
   - **Highlight & Jadwal TV:** Filter pertandingan *Semua*, *Tim Favorit*, *Live*, *Jadwal TV*, dan *Highlight Selesai*, lengkap dengan *timeline* kejadian penting saat pertandingan diketuk.
   - **Klasemen:** Tabel klasemen liga terkini dengan indikator zona Liga Champions, Liga Europa, dan degradasi, serta tombol bintang untuk memfavoritkan klub.
 
-### 4. Notifikasi Skor Individual Per Tim Favorit
+### 4. Notifikasi Skor Individual Per Tim Favorit 🌟
 - **Kontrol Per Tim di Pengaturan:** Di dalam **Pengaturan Fans Bola**, tersedia bagian khusus **Notifikasi Pertandingan Tim Favorit** dengan sakelar individual (*On/Off*) untuk setiap klub yang Anda favoritkan.
 - **Pembaruan Skor Otomatis & Manual:** Dapatkan peringatan saat pertandingan tim favorit sedang *Live*, terjadi gol baru, atau saat peluit akhir berbunyi, lengkap dengan tombol **Cek Skor Sekarang** dan dukungan izin notifikasi Android 13+.
 
-### 5. Widget Cuaca Real-Time
+### 5. Widget Cuaca Real-Time 🌟
 - **Informasi Sekilas:** Menampilkan suhu terkini, kondisi cuaca, dan nama kota langsung di beranda.
 - **Detail Prakiraan Lengkap:** Ketuk widget cuaca untuk melihat suhu terasa, kelembapan, kecepatan angin, indeks UV, prakiraan per jam, serta prakiraan 7 hari ke depan.
 - **Pencarian Kota & Lokasi Perangkat:** Cari kota secara manual, pilih kota populer cepat, atau gunakan lokasi perkiraan perangkat (*Coarse Location*).
 
-### 6. Personalisasi & Kontrol Widget
+### 6. Personalisasi & Kontrol Widget 🌟
 - **Sakelar Widget On / Off:** Nyalakan atau matikan **Widget Cuaca** dan **Widget Sepakbola** secara terpisah dari menu Pengaturan.
 - **Wallpaper dari Penyimpanan:** Pilih gambar favorit langsung dari penyimpanan HP melalui **Android Photo Picker** (tanpa memerlukan izin penyimpanan luas), atur tingkat kegelapan lapisan latar (*dimmer*), atau kembalikan ke Hitam OLED polos kapan saja.
 - **Pengaturan Launcher Utama:** Jadikan **Launcher Fans Bola** sebagai peluncur bawaan perangkat langsung dari menu Pengaturan.
 
 ---
+
+## Pengalaman Anda dimulai dari sini
+
+[⬇️ Unduh FSB Launcher (APK terbaru)](https://github.com/rreykeren/FSB-Launcher/releases/latest)
+
+> 📱 Izinkan instal dari sumber tidak dikenal bila diminta, lalu buka file APK dan pasang.
 
 ## Cara Penggunaan
 
@@ -83,5 +89,5 @@
 ---
 
 <p align="center">
-  <strong>Launcher Fans Bola</strong> • Dibuat dengan penuh perhatian oleh <strong>Riielt</strong>
+  <strong>FSB Launcher</strong> • Dibuat dengan penuh perhatian oleh <strong>Riielt</strong>
 </p>
