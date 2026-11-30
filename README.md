@@ -6,7 +6,7 @@
 
 
 <p align="center">
-  <img src="screenshots/beranda.png" width="250">
+  <img src="screenshots/home.png" width="250">
 </p>
 
 ---
@@ -94,10 +94,10 @@
 
 <p align="center">
   <img src="screenshots/score.png" width="250">
-  <img src="screenshots/jadwal.png" width="250">
+  <img src="screenshots/schedule.png" width="250">
   <img src="screenshots/fixtures.png" width="250">
+  <img src="screenshots/highlight.png" width="250">
   <img src="screenshots/settings.png" width="250">
-  <img src="screenshots/weather.png" width="250">
 </p>
 
 ---
