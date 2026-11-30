@@ -4,6 +4,11 @@
 >
 > *Dibuat di Indonesia oleh **Riielt*** 
 
+
+<p align="center">
+  <img src="screenshots/beranda.png" width="250">
+</p>
+
 ---
 
 ## Sekilas Tentang FSB Launcher 🚀🚀🚀
@@ -85,6 +90,15 @@
 2. Gunakan kolom pencarian kota, pilih chip kota cepat, atau ketuk ikon **Lokasi** di pojok kanan atas untuk memakai lokasi perangkat saat ini.
 
 ---
+### 6. Tampilan
+
+<p align="center">
+  <img src="screenshots/score.png" width="250">
+  <img src="screenshots/jadwal.png" width="250">
+  <img src="screenshots/fixtures.png" width="250">
+  <img src="screenshots/settings.png" width="250">
+  <img src="screenshots/weather.png" width="250">
+</p>
 
 ---
 
